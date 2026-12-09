@@ -1,0 +1,12 @@
+{
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  description: "Keep Forgejo's artifact action forks on their floating major tags (v4, v5, …).",
+  packageRules: [
+    {
+      description: "Only the vN tags carry Forgejo's 'disable GHES check' patch; vX.Y.Z tags are unpatched upstream releases that fail on Forgejo.",
+      matchManagers: ["github-actions"],
+      matchPackageNames: ["forgejo/upload-artifact", "forgejo/download-artifact"],
+      allowedVersions: "/^v\\d+$/",
+    },
+  ],
+}

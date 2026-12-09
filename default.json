@@ -11,6 +11,7 @@
     "local>sironheart/renovate-preset//language/goTooling.json5",
     "local>sironheart/renovate-preset//language/nodejsTooling.json5",
     "local>sironheart/renovate-preset//language/rustTooling.json5",
+    "local>sironheart/renovate-preset//policies/forgejoArtifactActions.json5",
     "local>sironheart/renovate-preset//policies/githubActionsGrouping.json5",
     "local>sironheart/renovate-preset//policies/lockFileMaintenanceAutomerge.json5",
     "local>sironheart/renovate-preset//policies/osvVulnerabilityAlerts.json5",
