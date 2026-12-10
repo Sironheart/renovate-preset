@@ -1,5 +1,5 @@
 [tools]
-lefthook = "2.3.1"
+lefthook = "2.3.2"
 node = "26.14.0"
 oxfmt = "0.78.0"
 "npm:renovate" = { version = "45.16.1", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
