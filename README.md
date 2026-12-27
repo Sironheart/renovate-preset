@@ -46,6 +46,7 @@ Presets are grouped by intent. Each file is self-documenting — open it for the
     - Automerge update creation windows do not overlap: lock maintenance Monday 00:00–04:00, Renovate/formatters 04:00–08:00 every second day, mise daily 08:00–12:00. Times use the configured Renovate timezone (UTC by default). Platform automerge remains enabled, so merging can happen outside these windows.
     - [`policies/rustNightlyAutomerge.json5`](./policies/rustNightlyAutomerge.json5) — group nightly Rust toolchains from mise/asdf and `rust-toolchain` files with `rust`/`rustlang/rust` Docker images. Updates run on the 1st and 15th; platform automerge follows required CI and may happen later. Stable Rust and ordinary Cargo crates are excluded.
     - [`policies/semanticCommitMessagesCi.json5`](./policies/semanticCommitMessagesCi.json5) — always use non-breaking `ci` commits for [CI managers](https://docs.renovatebot.com/configuration-options/#packagerulesmatchcategories), including GitHub/Forgejo/Gitea Actions and GitLab CI. Included in the default preset; when extending individually, load it after other commit-message policies. Major updates omit `!`, but can still break your pipelines.
-- [`versioning/`](./versioning) — custom `versioning` schemes for upstreams that ship non-semver tags.
+- [`versioning/`](./versioning) — dependency grouping and custom versioning schemes.
+    - [`versioning/pulumiGrouping.json5`](./versioning/pulumiGrouping.json5) — group Pulumi core CLI, SDK, and image updates. Renovate updates branches and automerges passing PRs only on Fridays from 20:00 to midnight in the configured timezone (UTC by default).
 
 [`default.json`](./default.json) lists every preset that ships in this repo.

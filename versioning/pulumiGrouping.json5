@@ -2,7 +2,7 @@
   $schema: "https://docs.renovatebot.com/renovate-schema.json",
   packageRules: [
     {
-      description: "Group Pulumi core CLI, SDK, and image updates.",
+      description: "Group and automerge Pulumi core CLI, SDK, and image updates on Fridays from 20:00 to midnight.",
       groupName: "Pulumi",
       groupSlug: "pulumi",
       matchPackageNames: [
@@ -12,6 +12,12 @@
         "docker.io/pulumi/pulumi",
         "ghcr.io/pulumi/pulumi",
       ],
+      schedule: ["* 20-23 * * 5"],
+      updateNotScheduled: false,
+      automerge: true,
+      automergeType: "pr",
+      platformAutomerge: false,
+      automergeSchedule: ["* 20-23 * * 5"],
     },
   ],
 }
