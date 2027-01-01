@@ -16,7 +16,7 @@
       updateNotScheduled: false,
       automerge: true,
       automergeType: "pr",
-      platformAutomerge: false,
+      platformAutomerge: true,
       automergeSchedule: ["* 20-23 * * 5"],
     },
   ],
